@@ -42,11 +42,13 @@ Format of configuration file settings.txt:
 * minimum term candidate frequency
 * minimum (implicit) acronym frequency
 * acronym recognition mode
+* profiling of the runtime, divided into blocks (0 is off, 1 is on)
 
 Default parameters in settings.txt:
 
 * pattern = "(((((NN|JJ) )*NN) IN (((NN|JJ) )*NN))|((NN|JJ )*NN POS (NN|JJ )*NN))|(((NN|JJ) )+NN)"
-* max = 3               : Jazzy distance treshold: How many operations away? Reduce for better similarity.
+* max = 3               : Jazzy distance threshold: How many operations away? Reduce for better similarity.
 * min = 2               : Term frequency threshold: occurrence > min. Increase for better precision.
 * MIN = 9               : Implicit acronym frequency threshold: occurrence > min. Increase for better precision
 * acronyms = explicit   : Acronyms have to be explicitly defined in text using parentheses.
+* profiling = 0         : Profiling is disabled
